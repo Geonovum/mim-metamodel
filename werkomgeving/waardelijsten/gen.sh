@@ -11,4 +11,5 @@ fi
 
 # Make graphml diagram
 #java -jar ../libs/rdf2xml.jar mim-rdf/buis.ttl media/buis.graphml ../libs/mim2graphml.xsl add media/buis-edited.graphml
-java -jar ../libs/rdf2xml.jar mim-rdf/athletiek.ttl media/athletiek.graphml ../libs/mim2graphml.xsl add media/athletiek-edited.graphml
+#java -jar ../libs/rdf2xml.jar mim-rdf/athletiek.ttl media/athletiek.graphml ../libs/mim2graphml.xsl add media/athletiek-edited.graphml
+java -jar ../libs/rdf2xml.jar mim-rdf/organisatie.ttl media/organisatie.graphml ../libs/mim2graphml.xsl add media/organisatie-edited.graphml

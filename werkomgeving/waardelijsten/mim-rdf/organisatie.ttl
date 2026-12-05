@@ -1,0 +1,80 @@
+@prefix mim: <http://modellen.mim-standaard.nl/def/mim#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+@prefix ex: <http://example.org/buis#>.
+
+ex:Organisatie a mim:Objecttype;
+  mim:naam "Organisatie";
+  mim:attribuut ex:Organisatie.RSIN;
+  mim:attribuut ex:Organisatie.handelsnaam;
+  mim:attribuut ex:Organisatie.vestigingsland;
+  mim:attribuut ex:Organisatie.rechtsvorm;
+.
+ex:Organisatie.RSIN a mim:Attribuutsoort;
+  mim:naam "RSIN";
+  mim:type mim:Integer;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:Organisatie.handelsnaam a mim:Attribuutsoort;
+  mim:naam "handelsnaam";
+  mim:type ex:CharacterString;
+  mim:kardinaliteit "1..1";
+.
+ex:Organisatie.vestigingsland a mim:Attribuutsoort;
+  mim:naam "vestigingsland";
+  mim:type ex:Land;
+  mim:kardinaliteit "1..1";
+.
+ex:Organisatie.rechtsvorm a mim:Attribuutsoort;
+  mim:naam "rechtsvorm";
+  mim:type ex:Rechtsvorm;
+  mim:kardinaliteit "1..1";
+.
+
+ex:Land a mim:Referentielijst;
+  mim:naam "Land";
+  mim:referentieElement ex:Land.code;
+  mim:referentieElement ex:Land.naam;
+  mim:referentieElement ex:Land.opgenomenOp;
+  mim:referentieElement ex:Land.geldigheid;
+.
+ex:Land.code a mim:ReferentieElement;
+  mim:naam "code";
+  mim:type mim:CharacterString;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:Land.naam a mim:ReferentieElement;
+  mim:naam "naam";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "1..1";
+.
+ex:Land.opgenomenOp a mim:ReferentieElement;
+  mim:naam "opgenomen op";
+  mim:type mim:Date;
+  mim:kardinaliteit "1..1";
+.
+ex:Land.geldigheid a mim:ReferentieElement;
+  mim:naam "geldigheid";
+  mim:type ex:Periode;
+  mim:kardinaliteit "1..1";
+.
+
+ex:Rechtsvorm a mim:Referentielijst;
+  mim:naam "Rechtsvorm";
+  mim:referentieElement ex:Rechtsvorm.code;
+  mim:referentieElement ex:Rechtsvorm.naam;
+.
+ex:Rechtsvorm.code a mim:ReferentieElement;
+  mim:naam "code";
+  mim:type mim:CharacterString;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:Rechtsvorm.naam a mim:ReferentieElement;
+  mim:naam "naam";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "1..1";
+.
