@@ -1,0 +1,79 @@
+@prefix mim: <http://modellen.mim-standaard.nl/def/mim#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+@prefix ex: <http://example.org/buis#>.
+
+ex:Buis a mim:Objecttype;
+  mim:naam "Buis";
+  mim:attribuut ex:Buis.productcode;
+  mim:attribuut ex:Buis.materiaal;
+  mim:attribuut ex:Buis.dikte;
+.
+ex:Buis.productcode a mim:Attribuutsoort;
+  mim:naam "productcode";
+  mim:type mim:Integer;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:Buis.materiaal a mim:Attribuutsoort;
+  mim:naam "materiaal";
+  mim:type ex:ChemischElement;
+  mim:kardinaliteit "1..1";
+.
+ex:Buis.dikte a mim:Attribuutsoort;
+  mim:naam "dikte";
+  mim:type ex:Dikte;
+  mim:kardinaliteit "1..1";
+.
+
+ex:Dikte a mim:Enumeratie;
+  mim:naam "Dikte";
+  mim:waarde ex:Dikte-10;
+  mim:waarde ex:Dikte-20;
+  mim:waarde ex:Dikte-30;
+.
+ex:Dikte-10 a mim:Enumeratiewaarde;
+  mim:naam "10";
+.
+ex:Dikte-20 a mim:Enumeratiewaarde;
+  mim:naam "20";
+.
+ex:Dikte-30 a mim:Enumeratiewaarde;
+  mim:naam "30";
+.
+
+ex:ChemischElement a mim:Referentielijst;
+  mim:naam "Chemisch element";
+  mim:referentieElement ex:ChemischElement.code;
+  mim:referentieElement ex:ChemischElement.naam;
+  mim:referentieElement ex:ChemischElement.nummer;
+  mim:referentieElement ex:ChemischElement.opgenomenOp;
+  mim:referentieElement ex:ChemischElement.geldigheid;
+.
+ex:ChemischElement.code a mim:ReferentieElement;
+  mim:naam "code";
+  mim:type mim:CharacterString;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:ChemischElement.naam a mim:ReferentieElement;
+  mim:naam "naam";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "1..1";
+.
+ex:ChemischElement.nummer a mim:ReferentieElement;
+  mim:naam "nummer";
+  mim:type mim:Integer;
+  mim:kardinaliteit "1..1";
+.
+ex:ChemischElement.opgenomenOp a mim:ReferentieElement;
+  mim:naam "opgenomen op";
+  mim:type mim:Date;
+  mim:kardinaliteit "1..1";
+.
+ex:ChemischElement.geldigheid a mim:ReferentieElement;
+  mim:naam "geldigheid";
+  mim:type ex:Periode;
+  mim:kardinaliteit "1..1";
+.

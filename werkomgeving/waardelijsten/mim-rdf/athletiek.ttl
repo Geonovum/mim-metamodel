@@ -1,0 +1,93 @@
+@prefix mim: <http://modellen.mim-standaard.nl/def/mim#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+@prefix ex: <http://example.org/buis#>.
+
+ex:Wedstrijduitslag a mim:Objecttype;
+  mim:naam "Wedstrijduitslag";
+  mim:attribuut ex:Wedstrijduitslag.onderdeel;
+  mim:attribuut ex:Wedstrijduitslag.status;
+.
+ex:Wedstrijduitslag.onderdeel a mim:Attribuutsoort;
+  mim:naam "onderdeel";
+  mim:type ex:Athletiekonderdeel;
+  mim:kardinaliteit "0..1";
+.
+ex:Wedstrijduitslag.status a mim:Attribuutsoort;
+  mim:naam "status";
+  mim:type ex:FinishStatus;
+  mim:kardinaliteit "0..1";
+.
+
+ex:FinishStatus a mim:Enumeratie;
+  mim:naam "Finish status";
+  mim:waarde ex:FinishStatus.DNF;
+  mim:waarde ex:FinishStatus.DNS;
+  mim:waarde ex:FinishStatus.Finished;
+.
+ex:FinishStatus.DNF a mim:EnumeratieWaarde;
+  mim:naam "http://knau.nl/status/DNF";
+.
+ex:FinishStatus.DNS a mim:EnumeratieWaarde;
+  mim:naam "http://knau.nl/status/DNS";
+.
+ex:FinishStatus.Finished a mim:EnumeratieWaarde;
+  mim:naam "http://knau.nl/status/Finished";
+.
+ex:FinishStatusConcept a mim:Generalisatie;
+  mim:subtype ex:FinishStatus;
+  mim:supertype ex:Concept;
+.
+
+ex:Athletiekonderdeel a mim:Referentielijst;
+  mim:naam "Athletiekonderdeel";
+  mim:referentieElement ex:Athletiekonderdeel.code;
+  mim:referentieElement ex:Athletiekonderdeel.naam;
+  mim:attribuut ex:Athletiekonderdeel.begrip;
+.
+ex:Athletiekonderdeel.code a mim:Attribuutsoort;
+  mim:naam "code";
+  mim:type mim:CharacterString;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:Athletiekonderdeel.naam a mim:Attribuutsoort;
+  mim:naam "naam";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "1..1";
+.
+ex:Athletiekonderdeel.begrip a mim:Attribuutsoort;
+  mim:naam "begrip";
+  mim:type ex:Concept;
+  mim:kardinaliteit "0..1";
+.
+
+ex:Concept a mim:Referentielijst;
+  mim:naam "Concept";
+  mim:referentieElement ex:Concept.URI;
+  mim:referentieElement ex:Concept.prefLabel;
+  mim:referentieElement ex:Concept.notation;
+  mim:referentieElement ex:Concept.definition;
+.
+ex:Concept.URI a mim:Attribuutsoort;
+  mim:naam "URI";
+  mim:type mim:IRI;
+  mim:identificerend true;
+  mim:kardinaliteit "1..1";
+.
+ex:Concept.prefLabel a mim:Attribuutsoort;
+  mim:naam "prefLabel";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "1..1";
+.
+ex:Concept.notation a mim:Attribuutsoort;
+  mim:naam "notation";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "0..1";
+.
+ex:Concept.definition a mim:Attribuutsoort;
+  mim:naam "definition";
+  mim:type mim:CharacterString;
+  mim:kardinaliteit "0..1";
+.
