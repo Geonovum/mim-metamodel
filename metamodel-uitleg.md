@@ -466,7 +466,7 @@ In een voorbeeld:
 
 #### Relatietype met kenmerken
 
-Uit de definitie van attribuuttype is (al) duidelijk dat een relatietype zelf ook kenmerken kan hebben. Zo kan uitdrukking worden gegeven aan het feit dat een relatie kenmerken kan hebben, zoals bijvoorbeeld de datum waarop een arbeidsrelatie is ontstaan.
+Uit de definitie van attribuuttype is (al) duidelijk dat een relatietype zelf ook kenmerken kan hebben. Zo kan uitdrukking worden gegeven aan het feit dat een relatie kenmerken kan hebben, zoals bijvoorbeeld de datum waarop een arbeidsrelatie is ontstaan. Of aan een relatietype al kenmerken zijn geattribueerd of niet, maakt niet uit voor het opnemen van een relatietype in een model. Zowel een relatietype die (nog) geen kenmerken heeft, als een relatietype-met-kenmerken betreffen hetzelfde concept in het MIM metamodel: een «relatietype».
 
 #### Condities
 
