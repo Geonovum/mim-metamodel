@@ -79,25 +79,30 @@ Belangrijke kenmerken van het beschouwingsdomein zijn:
 
 #### De basis: domeinobjecten en kenmerken
 
-> Een DOMEINOBJECT is een onderscheidbaar en identificeerbaar iets in de beschouwde werkelijkheid
+> Een DOMEINOBJECT is een onderscheidbaar en identificeerbaar iets met een eigen identiteit in de beschouwde werkelijkheid
 
 Wat we onderscheiden in een domein, en wat (dus) hier een domeinobject is, hangt af van wat we willen beschouwen. Deze keuzes over wat we willen onderscheiden leggen we vast in een conceptueel model. Een conceptueel model is, met andere woorden, een model van domeinobjecten. De term "domeinmodel" wordt dan ook wel gebruikt als synoniem voor een conceptueel model. Domeinobjecten kunnen zowel fysiek waarneembaar zijn, zoals een gebouw of voertuig, maar ook virtueel zoals giraal geld of het eigendom van een perceel. Ook hoeven domeinobjecten niet werkelijk te bestaan. Zo kun je het Star Wars domein beschouwen, en vanuit dat beschouwingsdomein gezien, bestaan zaken als light sabers en death stars.
 
 We gebruiken hier bewust het woord "domeinobject" om expliciet te maken dat we het over de objecten hebben die we beschouwen in een domein. Alles kan immers een object zijn, afhankelijk van wat je beschouwt. Zo hebben java-programmeurs het ook over objecten, maar dan bedoelen ze de java-objecten in hun programmeertaal (want dat is dan hetgeen ze beschouwen!). Verderop in dit document zullen we het hebben over gegevensobjecten. En dan bedoelen we dus ook weer die objecten die we beschouwen als we het over gegevens hebben, dwz: zoals ze voorkomen in het verwerkingsdomein.
 
-> [!NOTE]
-> Stel dat we een conceptueel model zouden maken van de Java programmeertaal. Het beschouwingsdomein is dan (dus) de Java programmeertaal. En de domeinobjecten zijn dan (dus) onder meer de Java-objecten (en classes, interfaces, functions, etc). Op diezelfde manier kunnen we *ook* een conceptueel model maken van de gegevensverwerking. De domeinobjecten zijn dan (dus) onder meer de gegevensobjecten. Vaak worden dergelijke modellen ook wel *meta*modellen genoemd, omdat we de gegevensverwerking zelf beschouwen, dwz: een model-van-een-model, en gegevens-over-gegevens.
-
-> Een KENMERK is een verschijnsel dat toegekend kan worden aan bepaalde DOMEINOBJECTen
-
-Als je een bepaald domeinobject beschrijft (bijvoorbeeld [Jan]), dan zul je het hebben over bepaalde kenmerken van Jan. Zoals het feit dat Jan een bepaalde lengte heeft, of getrouwd is, of ergens werkt. Dit zijn kenmerken van Jan, verschijnselen die we aan hem kunnen toekennen.
-
-De definities van «domeinobject» en «kenmerk» zijn vrij ruim. Er kan van alles onder vallen. Dat is bewust: we willen immers zo'n beetje alles kunnen beschouwen wat we relevant vinden *om* te beschouwen. Toch is er uit de definities wel het één en ander te halen:
+De definities van «domeinobject» is vrij ruim. Er kan van alles onder vallen. Dat is bewust: we willen immers zo'n beetje alles kunnen beschouwen wat we relevant vinden *om* te beschouwen. Toch is er uit de definitie wel het één en ander te halen:
 
 1. Een domeinobject is onderscheidbaar en identificeerbaar. Dit houdt in dat je over iets in het beschouwingsdomein kunt zeggen dat het er eentje is (en niet twee), dat het er zo-eentje is (en niet iets anders) en dat het die ene is (en niet een andere).
 2. Een domeinobject is iets in de beschouwde werkelijkheid. Dit houdt in dat wat je onderscheid, bepaald wordt door het domein **en** hoe je dit domein wilt beschouwen. In verschillende domeinen of vanuit verschillende invalshoeken kun je dus ook andere dingen (willen) onderscheiden. We stellen hier ook dat DE werkelijkheid niet bestaat, maar dat je er altijd met een bepaalde blik naar kijkt: jouw invalshoek op de beschouwde werkelijkheid.
-3. Een kenmerk is typisch voor bepaalde objecten in het domein. Dus bepaalde domeinobjecten *hebben* zo'n kenmerk. Zo'n kenmerk is overigens niet voorbehouden aan één type domeinobject. Zo kan het kenmerk «haarkleur» een kenmerk zijn van zowel (het haar van een voorkomen van) een mens, een konijn of zelfs een knuffelbeertje. We stellen hiermee alleen dat die objecten iets gemeen hebben: een haarkleur.
-4. Wat een kenmerk is, is ook domeinspecifiek. In het vorige voorbeeld zou je ook kunnen stellen dat mensen, konijnen en knuffelbeertjes geen «haarkleur» hebben, maar dat «haarkleur» een kenmerk is van «haar», en dat een kenmerk van mensen, konijnen en knuffelbeertjes is dat ze «haar» kunnen hebben. Dat laatste is net wat preciezer, maar mogelijk niet relevant in jouw domein. Andersom kan het ook zijn dat we het juist (alleen) relevant vinden wie de kenmerk «rood haar» heeft. Als we dat domein beschouwen, dan kennen we bijvoorbeeld alleen het kenmerk «rood haar», en kunnen we wel domeinobjecten onderscheiden in objecten die rood haar hebben, en de domeinobjecten die dat niet hebben. In dit domein kunnen we dan niet de domeinobjecten onderscheiden met een specifieke andere haarkleur.
+3. Een domeinobject heeft een eigen identiteit. Het "bestaat" in de beschouwde werkelijkheid. De identiteit volgt uit het domeinobject zelf, en niet uit een verbintenis tussen domeinobjecten (dan spreken we van een «relatie»)
+
+> [!NOTE]
+> Stel dat we een conceptueel model zouden maken van de Java programmeertaal. Het beschouwingsdomein is dan (dus) de Java programmeertaal. En de domeinobjecten zijn dan (dus) onder meer de Java-objecten (en classes, interfaces, functions, etc). Op diezelfde manier kunnen we *ook* een conceptueel model maken van de gegevensverwerking. De domeinobjecten zijn dan (dus) onder meer de gegevensobjecten. Vaak worden dergelijke modellen ook wel *meta*modellen genoemd, omdat we de gegevensverwerking zelf beschouwen, dwz: een model-van-een-model, en gegevens-over-gegevens.
+
+> Een KENMERK is een verschijnsel dat toegekend kan worden aan bepaalde DOMEINOBJECTen of RELATIEs
+
+Als je een bepaald domeinobject beschrijft (bijvoorbeeld [Jan]), dan zul je het hebben over bepaalde kenmerken van Jan. Zoals het feit dat Jan een bepaalde lengte heeft, of getrouwd is, of ergens werkt. Dit zijn kenmerken van Jan, verschijnselen die we aan hem kunnen toekennen.
+
+Ook de definitie van «kenmerk» is vrij ruim. Er kan van alles onder vallen. Dat is bewust: we willen immers zo'n beetje alles kunnen beschouwen wat we relevant vinden *om* te beschouwen. Toch is er uit de definitie wel het één en ander te halen:
+
+1. Een kenmerk is typisch voor bepaalde objecten in het domein. Dus bepaalde domeinobjecten *hebben* zo'n kenmerk. Zo'n kenmerk is overigens niet voorbehouden aan één type domeinobject. Zo kan het kenmerk «haarkleur» een kenmerk zijn van zowel (het haar van een voorkomen van) een mens, een konijn of zelfs een knuffelbeertje. We stellen hiermee alleen dat die objecten iets gemeen hebben: een haarkleur.
+2. Wat een kenmerk is, is ook domeinspecifiek. In het vorige voorbeeld zou je ook kunnen stellen dat mensen, konijnen en knuffelbeertjes geen «haarkleur» hebben, maar dat «haarkleur» een kenmerk is van «haar», en dat een kenmerk van mensen, konijnen en knuffelbeertjes is dat ze «haar» kunnen hebben. Dat laatste is net wat preciezer, maar mogelijk niet relevant in jouw domein. Andersom kan het ook zijn dat we het juist (alleen) relevant vinden wie de kenmerk «rood haar» heeft. Als we dat domein beschouwen, dan kennen we bijvoorbeeld alleen het kenmerk «rood haar», en kunnen we wel domeinobjecten onderscheiden in objecten die rood haar hebben, en de domeinobjecten die dat niet hebben. In dit domein kunnen we dan niet de domeinobjecten onderscheiden met een specifieke andere haarkleur.
+3. Ook relaties kunnen kenmerken hebben: het onderscheid tussen een domeinobject en een relatie is niet of het kenmerken heeft, maar of het een eigen identiteit heeft. Zie ook de uitleg over relaties in de sectie [Rollen en Relaties](#rollen-en-relaties).
 
 Per type domeinobject kunnen er wel specifieke condities gelden voor een kenmerk. Zo zou het kunnen zijn dat de mogelijke haarkleuren per type domeinobject kan verschillen. Dit onderscheid komt niet tot uitdrukking in (de definitie van) een kenmerk, maar juist in de specificatie van de attributie van zo'n kenmerk aan een objecttype, zie hieronder bij de typering van domeinobjecten.
 
@@ -106,13 +111,13 @@ Per type domeinobject kunnen er wel specifieke condities gelden voor een kenmerk
 
 #### Identificerend kenmerk en identificatoren
 
-Als we het over objecten in de fysieke werkelijkheid hebben, dan kunnen we die objecten aanwijzen. Zoals in de zin: "Hij daar, is de eigenaar". Stel dat die zin wordt uitgesproken in de winkel van Bakkerij Broodjes en er staan 5 mensen in die winkel, dan zul je de juiste persoon moeten aanwijzen! Je kunt ook gebruik maken van kenmerken die de juiste persoon identificeren, zoals in de zin: "Die lange man met rood haar daar, is Jan, de eigenaar". We willen het ook vaak kunnen hebben over domeinobjecten die we niet kunnen aanwijzen, maar wel kunnen identificeren. Bijvoorbeeld het huwelijk tussen [Jan] en [Marie]. Ook dan hebben we kenmerken van dat huwelijk nodig om het juiste huwelijk te kunnen identificeren.
+Als we het over objecten in de fysieke werkelijkheid hebben, dan kunnen we die objecten aanwijzen. Zoals in de zin: "Hij daar, is de eigenaar". Stel dat die zin wordt uitgesproken in de winkel van Bakkerij Broodjes en er staan 5 mensen in die winkel, dan zul je de juiste persoon moeten aanwijzen! Je kunt ook gebruik maken van kenmerken om naar de juiste persoon te verwijzen, zoals in de zin: "Die lange man met rood haar daar, is Jan, de eigenaar". We willen het ook vaak kunnen hebben over domeinobjecten die we niet kunnen aanwijzen, maar wel naar kunnen verwijzen. Bijvoorbeeld het huwelijk tussen [Jan] en [Marie]. Ook dan hebben we kenmerken van dat huwelijk nodig om naar het juiste huwelijk te kunnen verwijzen.
 
-> Een IDENTIFICEREND KENMERK is een KENMERK waarmee de identiteit van een DOMEINOBJECT, zo nodig in combinatie met andere IDENTIFICERENDE KENMERKen, kan worden vastgesteld
+> Een IDENTIFICEREND KENMERK is een KENMERK waarmee de identiteit van een DOMEINOBJECT of RELATIE, zo nodig in combinatie met andere IDENTIFICERENDE KENMERKen, kan worden vastgesteld
 
 Eén enkel identificerend kenmerk is vaak niet voldoende. Zo is in ons voorbeeld het niet voldoende om Jan daadwerkelijk uniek te kunnen identificeren: er zijn meer lange roodharige mannen op de wereld die Jan heten.
 
-> Een IDENTIFICATOR is een geheel van één of meerdere IDENTIFICERENDE KENMERKen waarmee de identiteit van een DOMEINOBJECT uniek kan worden vastgesteld
+> Een IDENTIFICATOR is een geheel van één of meerdere IDENTIFICERENDE KENMERKen waarmee de identiteit van een DOMEINOBJECT of RELATIE uniek kan worden vastgesteld
 
 Een identificator zou bijvoorbeeld kunnen bestaan uit de geboortedatum, geboorteplaats, voornaam en achternaam van een persoon. Daarnaast is denkbaar dat een afzonderlijk kenmerk wordt toegekend aan een object, juist om deze uniek te identificeren. Zo'n kenmerk is vaak niet rechtstreeks met het object verbonden, maar wordt erbij gehouden. De enige manier om zo'n toekend kenmerk daadwerkelijk aan het domeinobject te verbinden is door het er letterlijk op te plakken. Bijvoorbeeld een serienummer dat gegraveerd wordt in het chassis van een voertuig of een straatnaambordje dat langs een weg wordt geplaatst.
 
@@ -120,9 +125,18 @@ Veel identificerende kenmerken zijn, goed beschouwd, vaak geen intrinsiek kenmer
 
 > Een TOEGEKEND IDENTIFICEREND KENMERK is een IDENTIFICEREND KENMERK dat is toegekend aan een DOMEINOBJECT om dit domeinobject uniek te kunnen identificeren
 
+Merk op dat we bewust spreken over «aanwijzen», «identificeren» en «verwijzen» als drie verschillende handelingen:
+- Met "aanwijzen" bedoelen we het fysiek aanwijzen van een domeinobject, zoals: "Hij daar, is de eigenaar";
+- Met "verwijzen" bedoelen we het gebruiken van een identificator (één of meerdere kenmerken van een domeinobject) om precies één domeinobject te kunnen identificeren. We kunnen daarmee over dit domeinobject hebben, zonder dat we hem hoeven aan te wijzen of te identificeren.
+- Met "identificeren" bedoelen we het gebruiken van een identificator (één of meerdere kenmerken van een domeinobject) om zekerheid te hebben dat het het ook daadwerkelijk over dat ene domeinobject hebben. Zo kun je verwijzen naar een persoon met behulp van een BSN, maar omdat dit slechts een toegekend identificerend kenemerk is, kun je niet met zekerheid zeggen DAT het ook de persoon is die je denkt dat het is. Met behulp van een identiteitsbewijs zou je echter wel die vaststelling kunnen doen: door het BSN te verbinden met kenmerken die daadwerkelijk eigen zijn aan een persoon, is identificatie mogelijk.
+
 Om expliciet aan te geven dat een kenmerk daadwerkelijk **eigen** is aan een domeinobject, en dus niet is toegekend, kunnen we de term "intrinsiek kenmerk" gebruiken.
 
 Merk op dat wat we intrinsiek vinden en wat we toegekend vinden vooral een domeinaangelegenheid is: het is maar net hoe je er naar kijkt. Dat is dan ook precies wat we in een conceptueel model aan het doen zijn. Zo kun je stellen dat de naam van een persoon een intrinsiek kenmerk is, maar feitelijk is ook die maar toegekend ("en we noemen haar..."). En ook van het geslacht van een persoon kun je stellen dat dit een intrinsiek kenmerk is, terwijl er ook beschouwingsdomeinen zijn waar dit eerder als een toegekend kenmerk wordt gezien. Van belang is dus meer *of* er in de beschouwde werkelijkheid sprake is van een kenmerk van een domeinobject, en niet zozeer of dit intrinsiek dan wel toegekend is.
+
+> Een AFHANKELIJK DOMEINOBJECT is een DOMEINOBJECT met een eigen identiteit die gedeeltelijk volgt uit de samenhang met een ander DOMEINOBJECT
+
+In de beschouwde werkelijkheid kan een domeinobject een onderdeel zijn van een ander domeinobject. Hoewel we in zo'n geval wel spreken van een domeinobject, heeft zo'n domeinobject vaak geen volledig eigen identiteit: zijn identiteit is afhankelijk van de identiteit van het geheel waar het onderdeel van uitmaakt. Een goed voorbeeld is een orderregel: die kan niet los gezien worden van de order waar het deel van uitmaakt.
 
 #### Kenmerken en invullingen
 
@@ -180,9 +194,9 @@ Categorieën zijn vaak begrippen die al zijn onderkend in het begrippenmodel. Oo
 
 > Een ROL is een KENMERK dat wordt vervuld door een DOMEINOBJECT in een RELATIE
 
-> Een RELATIE is een verbintenis tussen DOMEINOBJECTen
+> Een RELATIE is een verbintenis tussen DOMEINOBJECTen met een identiteit die volgt uit de verbintenis
 
-Een rol bestaat altijd in de context van een relatie. Dat is anders dan bij een eigenschap. Voor een eigenschap is alleen maar nodig dat je weet over welk domeinobject het gaat, maar bij een rol heb je ook de relatie nodig. Een relatie lijkt op een domeinobject. Net als bij een domeinobject kan een relatie zelf ook kenmerken hebben. Het verschil met een domeinobject is dat een relatie altijd afhankelijk is in zijn bestaan van andere domeinobjecten. De arbeidsrelatie tussen Jan en Bakkerij Broodjes is een voorbeeld van een relatie. In deze specifieke relatie ligt de *invulling* van de rol werkgever bij [Bakkerij Broodjes] en de *invulling* van de rol werknemer bij [Jan]. Zonder deze twee invullingen, kan er ook geen sprake zijn van de betreffende relatie.
+Een rol bestaat altijd in de context van een relatie. Dat is anders dan bij een eigenschap. Voor een eigenschap is alleen maar nodig dat je weet over welk domeinobject het gaat, maar bij een rol heb je ook de relatie nodig. Een relatie lijkt op een domeinobject. Net als bij een domeinobject kan een relatie zelf ook kenmerken hebben. Het verschil met een domeinobject is dat een relatie altijd afhankelijk is in zijn bestaan van andere domeinobjecten. De identificator van een relatie zal dan ook bestaan uit de rollen die worden vervuld door de domeinobjecten in de relatie. De arbeidsrelatie tussen Jan en Bakkerij Broodjes is een voorbeeld van een relatie. In deze specifieke relatie ligt de *invulling* van de rol werkgever bij [Bakkerij Broodjes] en de *invulling* van de rol werknemer bij [Jan]. Zonder deze twee invullingen, kan er ook geen sprake zijn van de betreffende relatie.
 
 Rollen zijn primair kenmerkend aan een relatie. Zo zijn de rollen «werkgever» en «werknemer» kenmerken die slechts betekenis hebben in de context van een arbeidsrelatie. Zo kun je de volgende uitspraken doen:
 
@@ -207,7 +221,7 @@ We bedoelen hier dus echt [Bakkerij Broodjes] *zelf*. Dit is wezenlijk anders da
 
 In onze kijk op het beschouwingsdomein hebben we het over domeinobjecten gehad die kenmerken kunnen hebben en waarbij sprake kan zijn van relaties tussen domeinobjecten. Ook hebben we laten zien dat relaties kenmerken kunnen hebben, zonder dat we de relatie zelf als een (afzonderlijk) domeinobject zien. We vonden de relatie niet "bijzonder" genoeg om deze daadwerkelijk te onderscheiden als afzonderlijk domeinobject. Uiteindelijk is dit echter een keuze hoe je het domein wilt beschouwen.
 
-Een verbintenis tusssen twee domeinobjecten kan zo belangrijk zijn in een domein, dat we zo'n verbintenis beschouwen als een afzonderlijk domeinobject en niet alleen als een relatie. Zo kunnen we het bijvoorbeeld over het huwelijk tussen Jan en Marie hebben. Dit domeinobject kan zelf kenmerken hebben, zoals de huwelijksdatum, de gehuwden en getuigen. En we zullen zo'n domeinobject moeten kunnen identificeren. In dit geval zou de combinatie van de identificerende kenmerken van de huwelijkspartners en de huwelijksdatum daarvoor bruikbaar zijn. Het is echter ook denkbaar dat in het betreffende domein een afzonderlijk huwelijkskenmerk bestaat, bijvoorbeeld het nummer op de huwelijksakte. In dit voorbeeld beschouwen we dit huwelijks-fenomeen (dus) niet als een relatie tussen Jan en Marie, maar als "een huwelijk": een afzonderlijk domeinobject.
+Een verbintenis tusssen twee domeinobjecten kan zo belangrijk zijn in een domein, dat we zo'n verbintenis beschouwen als een afzonderlijk domeinobject en niet alleen als een relatie. Zo kunnen we het bijvoorbeeld over het huwelijk tussen Jan en Marie hebben. Dit domeinobject kan zelf kenmerken hebben, zoals de huwelijksdatum, de gehuwden en getuigen. En we zullen zo'n domeinobject moeten kunnen identificeren. In dit geval zou de combinatie van de identificerende kenmerken van de huwelijkspartners en de huwelijksdatum daarvoor bruikbaar zijn. Het is echter ook denkbaar dat in het betreffende domein een afzonderlijk huwelijkskenmerk bestaat, bijvoorbeeld het nummer op de huwelijksakte. In dit voorbeeld beschouwen we dit huwelijks-fenomeen (dus) niet als een relatie tussen Jan en Marie, maar als "een huwelijk": een afzonderlijk domeinobject met een eigen identiteit.
 
 Relaties hebben vaak te maken met gebeurtenissen van waaruit de relatie ontstaan. In bovenstaand voorbeeld stond de gebeurtenis centraal. Maar ook het resultaat van de gebeurtenis kan gezien worden als domeinobject. In zo'n geval zou huwelijk mogelijk een kenmerk «huwelijkse voorwaarden» hebben.
 
@@ -224,7 +238,7 @@ En ook de rol(invulling) zelf kunnen we zien als een domeinobject. Zo is een ken
 > - [Bakkerij Broodjes] is in deze betaling de betaler.
 
 > [!NOTE]
-> MIM is een metamodel. Het is geen aanpak om te komen tot het juiste model. MIM geeft dan ook geen specifieke richtlijnen of je een relatie c.q. rolinvulling als domeinobject zou moeten zien. Van belang is dat MIM geen onderscheid maakt tussen domeinobjecten die daadwerkelijk waarneembaar zijn en domeinobjecten die mogelijk ook als een relatie of rolinvulling kunnen worden gezien. Dit volgt uit de definitie van een domeinobject (zie ook de uitleg bij de definitie van het begrip «domeinobject» hierboven: "domeinobjecten kunnen zowel fysiek waarneembaar als virtueel zijn"). Ook maakt dit het makkelijker om MIM als uitwisselingsstandaard te gebruiken: een meer uitgebreide vorm van MIM zou het lastig maken om MIM uit te drukken in modelleertalen die dergelijke uitbreidingen niet kennen.
+> MIM is een metamodel. Het is geen aanpak om te komen tot het juiste model. MIM geeft dan ook geen specifieke richtlijnen of je een relatie c.q. rolinvulling als domeinobject zou moeten zien. Van belang is dat MIM geen onderscheid maakt tussen domeinobjecten die daadwerkelijk waarneembaar zijn en domeinobjecten die mogelijk ook als een relatie of rolinvulling kunnen worden gezien. Dit volgt uit de definitie van een domeinobject (zie ook de uitleg bij de definitie van het begrip «domeinobject» hierboven: "domeinobjecten kunnen zowel fysiek waarneembaar als virtueel zijn"). Ook maakt dit het makkelijker om MIM als uitwisselingsstandaard te gebruiken: een meer uitgebreide vorm van MIM zou het lastig maken om MIM uit te drukken in modelleertalen die dergelijke uitbreidingen niet kennen. De enige beperking die MIM oplegt is dat de identiteit van een domeinobject eigen is aan dat domeinobject (waarbij ook afhankelijke domeinobjecten mogen bestaan). Als de identiteit volledig wordt bepaald door de verbintenis tussen de domeinobjecten, dan kan er geen sprake zijn van een domeinobject, maar is -per definitie- sprake van een relatie.
 
 #### Veranderlijkheid van kenmerken
 
