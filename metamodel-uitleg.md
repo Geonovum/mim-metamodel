@@ -194,7 +194,9 @@ Categorieën zijn vaak begrippen die al zijn onderkend in het begrippenmodel. Oo
 
 > Een ROL is een KENMERK dat wordt vervuld door een DOMEINOBJECT in een RELATIE
 
-> Een RELATIE is een verbintenis tussen DOMEINOBJECTen met een identiteit die volgt uit de verbintenis
+> Een RELATIE is een verbintenis tussen DOMEINOBJECTen met een identiteit die volgt uit die verbintenis
+
+De identiteit volgt uit de verbintenis tussen de domeinobjecten. Ook de aard van de verbintenis speelt daarbij een rol. Zo kunnen er meerdere verschillende relaties zijn tussen dezelfde domeinobjecten.
 
 Een rol bestaat altijd in de context van een relatie. Dat is anders dan bij een eigenschap. Voor een eigenschap is alleen maar nodig dat je weet over welk domeinobject het gaat, maar bij een rol heb je ook de relatie nodig. Een relatie lijkt op een domeinobject. Net als bij een domeinobject kan een relatie zelf ook kenmerken hebben. Het verschil met een domeinobject is dat een relatie altijd bestaansafhankelijk is van de domeinobjecten die de rollen in de relatie vervullen. De arbeidsrelatie tussen Jan en Bakkerij Broodjes is een voorbeeld van een relatie. In deze specifieke relatie ligt de *invulling* van de rol werkgever bij [Bakkerij Broodjes] en de *invulling* van de rol werknemer bij [Jan]. Zonder deze twee invullingen, kan er ook geen sprake zijn van de betreffende relatie.
 
