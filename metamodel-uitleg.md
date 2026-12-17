@@ -203,6 +203,7 @@ Rollen zijn primair kenmerkend aan een relatie. Zo zijn de rollen «werkgever» 
 - De [Arbeidsrelatie tussen Jan en Bakkerij Broodjes] betreft «werknemer» [Jan];
 - De [Arbeidsrelatie tussen Jan en Bakkerij Broodjes] betreft «werkgever» [Bakkerij Broodjes];
 - De [Arbeidsrelatie tussen Jan en Bakkerij Broodjes] heeft «begindatum» "20 februari 2025".
+- De [Arbeidsrelatie tussen Jan en Bakkerij Broodjes] is vastgelegd in «overeenkomst» [Contract #125234];
 
 Relaties hebben in beginsel geen richting: de arbeidsrelatie is *tussen* [Jan] en [Bakkerij Broodjes]. Als we het over deze relatie gaan hebben, dan gebruiken we vaak *proposities*: uitspraken die iets zeggen over de relatie, bijvoorbeeld:
 
@@ -216,6 +217,11 @@ We bedoelen hier dus echt [Bakkerij Broodjes] *zelf*. Dit is wezenlijk anders da
 
 > [!NOTE]
 > Om bovenstaand verschil nog beter te doorgronden, kun je de vraag stellen: "Hoe lang bestaat Bakkerij Broodjes al?". Stel dat [Bakkerij Broodjes] is begonnen met broodjes bakken in 1925. Dan is het antwoord op deze vraag (dus) 100 jaar in 2025. Maar stel dat Bakkerij Broodjes van naam is veranderd in 2020 en oorspronkelijk "Bakkerij op de hoek" genoemd werd. Ook dan blijft het antwoord op bovenstaande vraag hetzelfde. Wel zou een andere vraag zijn: "Hoe lang heet Bakkerij Broodjes al zo?". Dan is het antwoord: pas 5 jaar.
+
+Uit bovenstaand voorbeeld is ook zichtbaar dat een relatie zelf kenmerken kan hebben, zoals het kenmerk «begindatum» (van de arbeidsrelatie). En omdat een kenmerk niet alleen eigenschappen betreft, maar ook een rol kan zijn, kun je zo ook spreken over het kenmerk «overeenkomst» met als invulling het domeinobject [Contract #125234], het daadwerkelijke document dat de contractuele afspraken omvat van de arbeidsrelatie tussen Jan en Bakkerij Broodjes.
+
+> [!NOTE]
+> Merk op dat een rol zelf alleen ingevuld kan worden door een domeinobject. Een relatie kan (dus) geen rol invullen. Relaties zijn strikt voorbehouden aan verbintenissen tussen domeinobjecten. Het is echter denkbaar dat de arbeidsrelatie in bovenstaand voorbeeld als domeinobject moet worden beschouwd. Daarmee "wordt" de arbeidsrelatie ook daadwerkelijk een domeinobject en - in die beschouwing - niet meer als relatie gezien. Dit wordt verder toegelicht in de volgende paragraaf.
 
 #### Relatie en rolinvullingen met kenmerken
 
